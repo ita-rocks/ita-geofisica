@@ -22,3 +22,14 @@ keywords:
   - carbonatite
   - mineral prospectivity
   - pre-registration
+preferred-citation:
+  type: article
+  title: "A pre-registered baseline for carbonatite-complex prospectivity in the Alto Paranaíba Igneous Province from public airborne magnetic data (GeoSGB Área 7)"
+  authors:
+    - family-names: Pedroso
+      given-names: Ruy
+      orcid: "https://orcid.org/0009-0009-1582-7928"
+  doi: 10.31223/X5HJ90
+  year: 2026
+  publisher:
+    name: EarthArXiv
