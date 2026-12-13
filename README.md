@@ -1,5 +1,7 @@
 # ita-geofisica
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162456.svg)](https://doi.org/10.5281/zenodo.25162456)
+
 **Open scientific core of [Itá](https://ita.rocks): magnetic processing, a verified Geosoft grid reader and the pre-registered
 GeoSGB 3069 baseline benchmark for the Alto Paranaíba carbonatite province (Minas Gerais, Brazil).**
 
