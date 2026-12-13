@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162456.svg)](https://doi.org/10.5281/zenodo.25162456)
 
+Preprint: Pedroso, R. (2026). *A pre-registered baseline for carbonatite-complex prospectivity in the Alto Paranaíba Igneous Province from public airborne magnetic data (GeoSGB Área 7).* EarthArXiv. https://doi.org/10.31223/X5HJ90
+
 **Open scientific core of [Itá](https://ita.rocks): magnetic processing, a verified Geosoft grid reader and the pre-registered
 GeoSGB 3069 baseline benchmark for the Alto Paranaíba carbonatite province (Minas Gerais, Brazil).**
 
