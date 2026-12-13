@@ -1,0 +1,27 @@
+{
+ "n_excluded": 2744,
+ "data32_asa": {
+  "spearman": 0.9411,
+  "pearson": 0.964,
+  "rms": 0.2008,
+  "median_ratio": 0.6658
+ },
+ "data32_up0": {
+  "spearman": 0.9587,
+  "pearson": 0.9386,
+  "rms": 0.1823,
+  "median_ratio": 1.0431
+ },
+ "data_ds_asa": {
+  "spearman": 0.9441,
+  "pearson": 0.9642,
+  "rms": 0.2007,
+  "median_ratio": 0.6648
+ },
+ "data_ds_up0": {
+  "spearman": 0.9677,
+  "pearson": 0.996,
+  "rms": 0.0478,
+  "median_ratio": 1.0429
+ }
+}

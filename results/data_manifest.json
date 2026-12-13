@@ -1,0 +1,50 @@
+{
+ "source": "GeoSGB (Serviço Geológico do Brasil) project 3069 — Levantamento Aerogeofísico de Minas Gerais, Área 7 (Patos de Minas–Araxá–Divinópolis), folder \"Grids\"",
+ "portal": "https://geosgb.sgb.gov.br",
+ "grid": {
+  "format": "Geosoft GRD v2, float32, zlib blocks (ES = 1028)",
+  "nx": 3713,
+  "ny": 3607,
+  "cell_m": 100.0,
+  "sw_node_easting": 183200.0,
+  "sw_node_northing": 7648500.0,
+  "crs": "Córrego Alegre / UTM 23S (EPSG:22523)"
+ },
+ "files": {
+  "AM-3069.grd": {
+   "sha256": "76a32410dc74e0903f7e99cf400dca09c00adf9d3bce80c71c8b47173463e22b",
+   "bytes": 25841685,
+   "unit": "nT (total field minus IGRF)"
+  },
+  "GT-3069.grd": {
+   "sha256": "b516d1ef9a02dcf44d01b2d526c9d256fe9d5269ddd43573efabce27f1b6079c",
+   "bytes": 25630854,
+   "unit": "nT/m (total gradient / analytic signal, SGB)"
+  },
+  "1DV-3069.grd": {
+   "sha256": "8f5fe4427a6ab23713837d2ae6bdd45f1f3585ee0a64e76cae166afffdcc26e2",
+   "bytes": 17643577,
+   "unit": "nT/m (first vertical derivative, SGB)"
+  },
+  "eTh-3069.grd": {
+   "sha256": "3c39ceae5bc1a53fc117804c20923d55c2734a0525540a499667e6eb4217b85f",
+   "bytes": 24965098,
+   "unit": "ppm"
+  },
+  "Kperc-3069.grd": {
+   "sha256": "5c1a6d7f84ab11b6a62b331845409d59bd478d1c0779896559ca8c1c530cdbfa",
+   "bytes": 25321199,
+   "unit": "%"
+  },
+  "eU-3069.grd": {
+   "sha256": "9bedbdddee16afaa3a7e4db30697fc29aead6e86b3f3095c6e01e36336d4dfd0",
+   "bytes": 25383530,
+   "unit": "ppm"
+  },
+  "MDT-3069.grd": {
+   "sha256": "c1aba61b3345af2f74e5f17acad199f2371a679bc3537ef15e9d45097ce36400",
+   "bytes": 23769628,
+   "unit": "m (terrain)"
+  }
+ }
+}
