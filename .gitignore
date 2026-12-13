@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.grd
+*.npy
+*.zip
+.DS_Store
