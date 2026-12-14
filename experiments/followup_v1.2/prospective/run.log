@@ -1,0 +1,5 @@
+[     2s] T1 bodies inside AOI: 624
+[    21s] T1-fraco bodies: 417 cells 2887
+[    23s] BASELINE LOCKED ASA {'ASA': (0.00109, 0.29535), 'NSS': (0.00107, 0.29708)} prevalence 0.000826 sha256 eec4bb1af47bd44b450f5b956cb9ddf847723676046fd4f564bb3f037a34b89b
+[    26s] X (3493350, 32)
+[   541s] PROSPECTIVE targets 20 sha256 4b5d955ac75795c84dfc4a49497701a4ce3730568fe5e88c6e594f03cfd8e6af

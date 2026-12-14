@@ -1,0 +1,124 @@
+{
+ "protocol": "v1.1.3 SHA-256 a773fd3c\u2026dc534",
+ "features": [
+  "log_asa",
+  "log_asa_mean0.5km",
+  "log_asa_mean2km",
+  "log_asa_mean8km",
+  "log_nss",
+  "log_nss_mean0.5km",
+  "log_nss_mean2km",
+  "log_nss_mean8km",
+  "tilt_asa",
+  "tilt_asa_mean0.5km",
+  "tilt_asa_mean2km",
+  "tilt_asa_mean8km",
+  "am",
+  "am_mean0.5km",
+  "am_mean2km",
+  "am_mean8km",
+  "eth",
+  "eth_mean0.5km",
+  "eth_mean2km",
+  "eth_mean8km",
+  "k",
+  "k_mean0.5km",
+  "k_mean2km",
+  "k_mean8km",
+  "eu",
+  "eu_mean0.5km",
+  "eu_mean2km",
+  "eu_mean8km",
+  "mdt",
+  "mdt_mean0.5km",
+  "mdt_mean2km",
+  "mdt_mean8km"
+ ],
+ "groups": {
+  "G2": {
+   "S_cons": 0.015650593270070234,
+   "S_exp": 0.01565002075371778,
+   "S_star": 0.0013571500135972634,
+   "sat": false,
+   "sat_exp": false,
+   "A": {
+    "0.25%": 0.002214722632356043,
+    "0.5%": 0.0716093651128454,
+    "2.0%": 0.8468677494199536
+   },
+   "n_poly": 9482,
+   "poly_km2": 94.82000000000001,
+   "poly_cover": 1.0,
+   "p_null": 0.006,
+   "p_null_conservative": 0.007984031936127744,
+   "baseline_best": 0.004661428142041291,
+   "baseline_ASA": 0.005500164598451374,
+   "baseline_NSS": 0.004661428142041291,
+   "baseline_saturated": false,
+   "ratio_model_over_baseline": 3.3574674527143236,
+   "halved": false,
+   "train_groups": [
+    "G3",
+    "G4"
+   ]
+  },
+  "G3": {
+   "S_cons": 0.02902314397354977,
+   "S_exp": 0.029023143973549746,
+   "S_star": 0.00022743212102995693,
+   "sat": false,
+   "sat_exp": false,
+   "A": {
+    "0.25%": 0.0,
+    "0.5%": 0.0,
+    "2.0%": 0.0
+   },
+   "n_poly": 1589,
+   "poly_km2": 15.89,
+   "poly_cover": 1.0,
+   "p_null": 0.02,
+   "p_null_conservative": 0.021956087824351298,
+   "baseline_best": 0.013015300499520488,
+   "baseline_ASA": 0.013015300499520488,
+   "baseline_NSS": 0.014892009103010029,
+   "baseline_saturated": false,
+   "ratio_model_over_baseline": 2.2299250005498563,
+   "halved": false,
+   "train_groups": [
+    "G2",
+    "G4"
+   ]
+  },
+  "G4": {
+   "S_cons": 0.004285284898449926,
+   "S_exp": 0.004285284898449912,
+   "S_star": 0.0005015243247885267,
+   "sat": false,
+   "sat_exp": false,
+   "A": {
+    "0.25%": 0.3841324200913242,
+    "0.5%": 0.5976027397260274,
+    "2.0%": 1.0
+   },
+   "n_poly": 3504,
+   "poly_km2": 35.04,
+   "poly_cover": 1.0,
+   "p_null": 0.0,
+   "p_null_conservative": 0.001996007984031936,
+   "baseline_best": 0.004582134627220236,
+   "baseline_ASA": 0.004582134627220236,
+   "baseline_NSS": 0.004621351997366463,
+   "baseline_saturated": false,
+   "ratio_model_over_baseline": 0.9352158430686716,
+   "halved": false,
+   "train_groups": [
+    "G2",
+    "G3"
+   ]
+  }
+ },
+ "model": "PU-bagging, 5 bags x (HistGBM + RF), 2-pass (spy exclusion 7.5%)",
+ "verdict": "FAIL (baseline ties or wins: ML does not add in T2)",
+ "n_groups_halved": 0,
+ "n_groups_nonsaturated": 3
+}

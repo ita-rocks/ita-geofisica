@@ -1,0 +1,13 @@
+[     1s] AU points 256 cells 1809 baseline (locked) MAG- 0.00133 0.1647
+[     5s] X (3517238, 32) ['log_asa', 'log_asa_m5', 'log_asa_m21', 'log_asa_m81', 'log_nss', 'log_nss_m5', 'log_nss_m21', 'log_nss_m81', 'tilt_asa', 'tilt_asa_m5', 'tilt_asa_m21', 'tilt_asa_m81', 'am', 'am_m5', 'am_m21', 'am_m81', 'eth', 'eth_m5', 'eth_m21', 'eth_m81', 'k', 'k_m5', 'k_m21', 'k_m81', 'eu', 'eu_m5', 'eu_m21', 'eu_m81', 'mdt', 'mdt_m5', 'mdt_m21', 'mdt_m81']
+[     5s] fold 0: train pos cells 1387, test cells 790232, test pos cells 287
+[   220s] fold 0 done
+[   220s] fold 1: train pos cells 1145, test cells 766959, test pos cells 370
+[   429s] fold 1 done
+[   429s] fold 2: train pos cells 917, test cells 674779, test pos cells 611
+[   638s] fold 2 done
+[   638s] fold 3: train pos cells 1437, test cells 718907, test pos cells 178
+[   852s] fold 3 done
+[   852s] fold 4: train pos cells 1098, test cells 566361, test pos cells 363
+[  1057s] fold 4 done
+[  1059s] AU MODEL AUPRC 0.00237 vs 0.00133 | S50 0.1203 vs 0.1647 | blocks 22 / 28 | top {'1%': 23, '5%': 72, '10%': 112} vs {'1%': 4, '10%': 100, '5%': 61} | VERDICT FAIL

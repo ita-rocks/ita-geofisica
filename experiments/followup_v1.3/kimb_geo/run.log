@@ -1,0 +1,16 @@
+[     2s] T1 bodies inside AOI: 624
+[    20s] T1-fraco bodies: 417 cells 2887
+[    24s] BASELINE LOCKED ASA {'ASA': (0.00109, 0.29535), 'NSS': (0.00107, 0.29708), 'AM': (0.0008, 0.51673), 'eTh': (0.00063, 0.62575), 'K': (0.00103, 0.38286), 'eU': (0.00066, 0.6207)} prevalence 0.000826 sha256 c77bad0f4ec8b7b1a7a3ce8846b0616236af979bb5d67ff9cb1fc5435dd6f506
+[    27s] geology units 95 one-hot kept 16
+[    30s] X (3493350, 49)
+[    30s] fold 0: train pos cells 17129, test cells 543805
+[   373s] fold 0 done
+[   373s] fold 1: train pos cells 17832, test cells 713712
+[   718s] fold 1 done
+[   718s] fold 2: train pos cells 16174, test cells 659299
+[  1054s] fold 2 done
+[  1054s] fold 3: train pos cells 3932, test cells 957526
+[  1336s] fold 3 done
+[  1336s] fold 4: train pos cells 17386, test cells 619008
+[  1685s] fold 4 done
+[  1686s] MODEL AUPRC 0.0072 vs 0.00109 | S50 0.11765 vs 0.29535 | blocks 31 / 41 | VERDICT PASS

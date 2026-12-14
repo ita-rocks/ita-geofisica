@@ -1,0 +1,4 @@
+kimb_geo [  1686s] MODEL AUPRC 0.0072 vs 0.00109 | S50 0.11765 vs 0.29535 | blocks 31 / 41 | VERDICT PASS
+kimb_geo_ns [   679s] MODEL AUPRC 0.00135 vs 0.00109 | S50 0.36691 vs 0.29535 | blocks 24 / 41 | VERDICT FAIL
+kimb_geo_ew [   674s] MODEL AUPRC 0.00105 vs 0.00109 | S50 0.38559 vs 0.29535 | blocks 24 / 41 | VERDICT FAIL
+DONE

@@ -1,0 +1,2 @@
+[     8s] 3066 T1 bodies in footprint 184 | T1-fraco 92 cells 626 | p2p median 0.1818 | complexes ['cat1', 'cat2']
+[    19s] BASELINES LOCKED {'A': ('TH', 0.00052, 0.2253, 0.000189, 92), 'B': ('TH', 0.00056, 0.1688, 0.000148, 69)} sha256 47232e95780a410d4bd7ec798880d0d025331a620e99cbfaa28586e8d8a65bb8

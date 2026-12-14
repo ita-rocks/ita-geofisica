@@ -1,0 +1,40 @@
+[     4s] AOI cells 3493350 valid 3493350
+[     6s] features 32
+[     8s] X (3493350, 32)
+[     8s] === test group G2
+[    52s]    bag 1 done
+[    82s]    bag 2 done
+[   118s]    bag 3 done
+[   161s]    bag 4 done
+[   196s]    bag 5 done
+[   246s]    bag 1 done
+[   299s]    bag 2 done
+[   350s]    bag 3 done
+[   404s]    bag 4 done
+[   454s]    bag 5 done
+[   455s] G2 S_model 0.01565 baseline 0.00466 ratio 3.357 p 0.006
+[   455s] === test group G3
+[   491s]    bag 1 done
+[   527s]    bag 2 done
+[   561s]    bag 3 done
+[   599s]    bag 4 done
+[   636s]    bag 5 done
+[   682s]    bag 1 done
+[   727s]    bag 2 done
+[   772s]    bag 3 done
+[   812s]    bag 4 done
+[   856s]    bag 5 done
+[   856s] G3 S_model 0.02902 baseline 0.01302 ratio 2.23 p 0.02
+[   856s] === test group G4
+[   895s]    bag 1 done
+[   943s]    bag 2 done
+[   980s]    bag 3 done
+[  1016s]    bag 4 done
+[  1063s]    bag 5 done
+[  1109s]    bag 1 done
+[  1151s]    bag 2 done
+[  1193s]    bag 3 done
+[  1240s]    bag 4 done
+[  1289s]    bag 5 done
+[  1290s] G4 S_model 0.00429 baseline 0.00458 ratio 0.935 p 0.0
+[  1290s] VERDICT FAIL (baseline ties or wins: ML does not add in T2) 0 / 3

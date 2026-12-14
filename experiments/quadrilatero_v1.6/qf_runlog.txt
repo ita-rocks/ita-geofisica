@@ -1,0 +1,1 @@
+2026-12-14T04:17:21Z qf_prep.py run (grids; FFT window narrowed twice for memory before the final run, see prep.log). prereg run -> qf_prereg.json (baselines locked, sha256 53c2973e...). ADDENDUM_v1.6.md written; qf.sha256 written. Starting run_all.sh (FE, AU, MN).

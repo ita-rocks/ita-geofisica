@@ -1,0 +1,19 @@
+[     0s] SIGN SIGN.GRD nx 5061 ny 3848 cell 62.5 x0 454375.0 ytop 7879687.5 comp True finite 9076105 range -4.627425193786621 204.56668090820312
+[     1s] MAG Mag.grd nx 5105 ny 3904 cell 62.5 x0 454312.5 ytop 7883250.0 comp True finite 9017471 range -7355.43017578125 8776.59375
+[     1s] TH Th_PPM.grd nx 5077 ny 3873 cell 62.5 x0 453812.5 ytop 7880750.0 comp True finite 9004996 range -16.096052169799805 320.1585388183594
+[     2s] K K_PERC.grd nx 5077 ny 3873 cell 62.5 x0 453812.5 ytop 7880750.0 comp True finite 9004996 range -6.817259788513184 19.93674087524414
+[     2s] U U_PPM.grd nx 5063 ny 3851 cell 62.5 x0 454375.0 ytop 7879937.5 comp True finite 9004996 range -3.84971022605896 31.57855796813965
+[     2s] MDT MDT.grd nx 5063 ny 3851 cell 62.5 x0 454375.0 ytop 7879937.5 comp True finite 9004996 range 104.324951171875 2130.6494140625
+[     2s] common grid EPSG:22523 x0 453900.0 ytop 7883200.0 nx 3195 ny 2445
+[     3s] SIGN resampled finite 3545342
+[     3s] MAG resampled finite 3522437
+[     4s] TH resampled finite 3517578
+[     4s] K resampled finite 3517578
+[     5s] U resampled finite 3517573
+[     6s] MDT resampled finite 3517573
+[     6s] FFT window columns 13 3161 Mag columns 5 3168 Mag cells lost 261
+[     7s] IGRF 2000.8 at centre -20.246 -43.912 I -31.08 D -21.23
+[    16s] asa finite 3522176 range 0.0001001709679258056 23.048791885375977
+[    16s] tiltasa finite 3522176 range -1.5707142353057861 1.5703210830688477
+[    16s] nss finite 3522176 range 0.00034000998130068183 30.231550216674805
+[    19s] {'crs': 'EPSG:22523', 'x0': np.float64(453900.0), 'ytop': np.float64(7883200.0), 'nx': 3195, 'ny': 2445, 'cell': 100.0, 'valid_cells': 3517238, 'valid_km2': 35172.38, 'lon_range': [-45.43021508299607, -42.42611524948162], 'lat_range': [-21.34727247085346, -19.16309438773579], 'fft_cols': [13, 3161], 'igrf': {'epoch': 2000.8, 'h_km': 0.9, 'inc': -31.076340250302643, 'dec': -21.225279825745403, 'lat_c': -20.245823297642676, 'lon_c': -43.9121395176432}, 'd_up': 100.0, 'spearman_itaASA_vs_SIGN': 0.9478660811318007, 'n_core': 3297315}

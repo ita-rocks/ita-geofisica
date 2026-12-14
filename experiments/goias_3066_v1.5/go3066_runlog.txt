@@ -1,0 +1,1 @@
+2026-12-14T02:36:42Z run A attempt 1 killed after ~34 min in fold 0 (no fold finished, no scores produced): CPU contention with a concurrent job + OpenMP oversubscription. Restarted with OMP_NUM_THREADS=1 (env only; scripts unchanged).

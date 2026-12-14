@@ -1,0 +1,6 @@
+UTC 2026-12-14T04:17:21Z  hashed before runs FE, AU, MN
+d26c920f0eaa6208870d4bec51867636d7f88d285966f9cc9d398fe3997fb795  ADDENDUM_v1.6.md
+53c2973e2d6e4b3c6c1621d57e7d26cf758f1c947393f8c5a3c55c4dac93bbbe  qf_prereg.json
+c4cf58044be7dab9576e2aa8548794b62d316a13c80bb437860e7ec2dcbb1298  scripts/qf_prep.py
+b5bb7ea43be94efe3fd1d7869ccd1d82c1c329784dc61bade0ddcb6eb9c7dafd  scripts/qf_run.py
+d0d38cb63db8f2ac1fc3b70884bf09867a1dabc9baefaf14f734c25bc0c3497e  scripts/run_all.sh

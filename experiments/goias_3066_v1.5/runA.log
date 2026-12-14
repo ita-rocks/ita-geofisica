@@ -1,0 +1,13 @@
+[     7s] 3066 T1 bodies in footprint 184 | T1-fraco 92 cells 626 | p2p median 0.1818 | complexes ['cat1', 'cat2']
+[    18s] X (3320812, 32)
+[    19s] fold 0: train pos cells 4875, test cells 705623
+[   398s] fold 0 done
+[   398s] fold 1: train pos cells 5207, test cells 644352
+[   796s] fold 1 done
+[   796s] fold 2: train pos cells 5211, test cells 614569
+[  1198s] fold 2 done
+[  1198s] fold 3: train pos cells 4850, test cells 673236
+[  1597s] fold 3 done
+[  1597s] fold 4: train pos cells 373, test cells 683032
+[  1882s] fold 4 done
+[  1882s] MODEL AUPRC 0.00082 vs TH 0.00052 | S50 0.1317 vs 0.2253 | blocks 7 / 11 | VERDICT FAIL

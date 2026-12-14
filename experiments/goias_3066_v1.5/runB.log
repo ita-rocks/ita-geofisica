@@ -1,0 +1,4 @@
+[     7s] 3066 T1 bodies in footprint 184 | T1-fraco 92 cells 626 | p2p median 0.1818 | complexes ['cat1', 'cat2']
+[    44s] 3069 train: bodies 624 pos cells 18879 unl cells 3474471
+[    50s] X9 (3493350, 32) X66 (3248974, 32)
+[   995s] MODEL AUPRC 0.00026 vs TH 0.00056 | S50 0.3069 vs 0.1688 | blocks 8 / 11 | VERDICT FAIL

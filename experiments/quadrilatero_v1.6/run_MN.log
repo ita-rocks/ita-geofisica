@@ -1,0 +1,13 @@
+[     1s] MN points 232 cells 1635 baseline (locked) MDT+ 0.0024 0.1989
+[     6s] X (3517238, 32) ['log_asa', 'log_asa_m5', 'log_asa_m21', 'log_asa_m81', 'log_nss', 'log_nss_m5', 'log_nss_m21', 'log_nss_m81', 'tilt_asa', 'tilt_asa_m5', 'tilt_asa_m21', 'tilt_asa_m81', 'am', 'am_m5', 'am_m21', 'am_m81', 'eth', 'eth_m5', 'eth_m21', 'eth_m81', 'k', 'k_m5', 'k_m21', 'k_m81', 'eu', 'eu_m5', 'eu_m21', 'eu_m81', 'mdt', 'mdt_m5', 'mdt_m21', 'mdt_m81']
+[     6s] fold 0: train pos cells 1344, test cells 790232, test pos cells 120
+[   212s] fold 0 done
+[   212s] fold 1: train pos cells 921, test cells 766959, test pos cells 541
+[   385s] fold 1 done
+[   385s] fold 2: train pos cells 1075, test cells 674779, test pos cells 343
+[   595s] fold 2 done
+[   595s] fold 3: train pos cells 1502, test cells 718907, test pos cells 92
+[   805s] fold 3 done
+[   805s] fold 4: train pos cells 627, test cells 566361, test pos cells 539
+[   988s] fold 4 done
+[   990s] MN MODEL AUPRC 0.00336 vs 0.0024 | S50 0.2149 vs 0.1989 | blocks 16 / 25 | top {'1%': 31, '5%': 73, '10%': 92} vs {'1%': 32, '10%': 82, '5%': 75} | VERDICT FAIL

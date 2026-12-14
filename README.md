@@ -8,6 +8,8 @@ Preprint: Pedroso, R. (2026). *A pre-registered baseline for carbonatite-complex
 **Open scientific core of [Itá](https://ita.rocks): magnetic processing, a verified Geosoft grid reader and the pre-registered
 GeoSGB 3069 baseline benchmark for the Alto Paranaíba carbonatite province (Minas Gerais, Brazil).**
 
+**Pre-registered model tests:** see [`experiments/`](experiments/). Headline: on 417 small, weakly magnetic intrusions, the model captures 149 in the top 5 % of the area versus 0 for the analytic signal (AUPRC 6.6×, area to half the bodies 11.7 % vs 29.5 %), stable across seeds, tree algorithms and added geology. Every run, including the failures, is reported.
+
 ![ASA over the GeoSGB 3069 survey with the known complexes](results/figures/asa_aoi.png)
 
 ## What and why
