@@ -1,6 +1,6 @@
 # ita-geofisica
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25162456-blue)](https://doi.org/10.5281/zenodo.25162456)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25179081-blue)](https://doi.org/10.5281/zenodo.25179081)
 [![Preprint](https://img.shields.io/badge/EarthArXiv-10.31223%2FX5HJ90-orange)](https://doi.org/10.31223/X5HJ90)
 
 Preprint: Pedroso, R. (2026). *A pre-registered baseline for carbonatite-complex prospectivity in the Alto Paranaíba Igneous Province from public airborne magnetic data (GeoSGB Área 7).* EarthArXiv. https://doi.org/10.31223/X5HJ90
