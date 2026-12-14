@@ -129,7 +129,7 @@ Of the 26 occurrences more than 2 km from any known body, 1 falls in the top 10 
 
 Both tree ensembles pass on their own; a linear model does not, so the gain depends on non-linear interactions. With 50 km blocks the model still beats the baseline on AUPRC (3.2×) and blocks won, but not on the area rule.
 
-## Second province, Goiás survey 3066, protocol addendum v1.5 · pre-registered
+## Adjacent survey, Goiás 3066 (Faixa Brasília Sul), protocol addendum v1.5 · pre-registered
 
 [`goias_3066_v1.5/`](goias_3066_v1.5/)
 
@@ -142,7 +142,7 @@ Hashed 2026-12-14 02:04 UTC before running. Survey 3066 is only distributed as c
 
 Within Goiás the model beats the best layer but misses two margins; with quantized inputs and few blocks it cannot separate a limit of the method from a limit of the data. Direct transfer fails, consistent with the GEO-NS/EW runs.
 
-## Other commodities, Quadrilátero Ferrífero (Codemig Área 2), protocol addendum v1.6 · pre-registered
+## Other commodities, Quadrilátero Ferrífero region (Codemig Área 2, central QF not covered), protocol addendum v1.6 · pre-registered
 
 [`quadrilatero_v1.6/`](quadrilatero_v1.6/)
 
